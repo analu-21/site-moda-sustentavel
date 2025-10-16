@@ -1,0 +1,55 @@
+/* Cards de roupas */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 colunas iguais */
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background: rgba(44, 14, 92, 0.8);
+  border-radius: 15px;
+  padding: 20px;
+  width: 22%;               /* Cada card ocupa 22% da largura da linha */
+  min-width: 350px;         /* Mantém tamanho mínimo para não quebrar layout */
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-sizing: border-box;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  animation: pulse 2s infinite ease-in-out;
+}
+
+
+.card h3 {
+  font-size: 1.2rem;
+  color: #f7a1f5;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #ddd;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(244,157,255,0.3);
+}
+
+/* Responsivo */
+@media (max-width: 1024px){
+  .cards {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards por linha */
+  }
+}
+
+@media (max-width: 768px){
+  .cards {
+    grid-template-columns: 1fr; /* 1 card por linha */
+  }
+}
